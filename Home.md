@@ -1,1 +1,3 @@
 Welcome to the trivial-soen341project2023 wiki!
+
+This project is to create a simplified version of a Career service platform with core features such as (Browsing for available postings, Adding and manage postings to the System by the Employers, Candidates can apply to Employers job postings and get informed by the Employer if candidate gets selected, Creating and Managing Student Profile) which will allow students and employers to create an account to apply/create job postings and managing their accounts. Also, the admin will have the control over the accounts, postings and eployers accounts (Add, delete, update).
