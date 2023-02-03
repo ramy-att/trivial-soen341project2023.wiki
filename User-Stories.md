@@ -1,5 +1,5 @@
 ## User Story 1: 
-As a student I want to be able to sign up, sign in and edit my information.
+As a student I want to be able to sign up, sign in and edit my information. 
 
 ## User Story 2:
 As a Employer I would like to be able to create ,edit, or delet postings. Also to be able to see the applicants to every specfic posting. 
