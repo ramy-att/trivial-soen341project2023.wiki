@@ -1,20 +1,40 @@
+# Story Points Explanation:
+## Our story point system will be on a scale from 1-5.
+## The points will be based on complexity.
+    1: trivial (easy) task
+    |
+    |
+    |
+    5: Hardest task,
+## Each user story must have assigned story points.
+
+User Story N: Story Points;
+
 # Sprint 2
 
-## User Story 1: 
-As a student I want to be able to sign up, sign in and edit my information. 
+## User Story 1: 3
+As a user I want to be able to sign up, sign in.
+https://github.com/ramy-att/trivial-soen341project2023/issues/39
+https://github.com/ramy-att/trivial-soen341project2023/issues/32
+https://github.com/ramy-att/trivial-soen341project2023/issues/38
+https://github.com/ramy-att/trivial-soen341project2023/issues/5
 
-## User Story 2:
-As a student, I would like to be able to browse postings and apply to any of the ones available to me.
 
-## User story 3: 
-As a student, I would like to able to manage my accounts information and update it. 
+## User Story 2: 4
+As a Employer I would like to be able to create ,edit, or delete postings. Also to be able to see the applicants to every specific posting. 
+
+
+## User Story 3: 4
+As a student I would like to be ablle to browse postings and apply to any of the ones available to me.
+https://github.com/ramy-att/trivial-soen341project2023/issues/24
+
+
+## User story 4: 4
+As an Admin, I would like to be able to delete users (Employer, student) accounts.
+
+## User story 5 (Might be pushed on to next sprint): 3
+As an Admin, I would like to be able manage the applications.
+
+## User story 6: 2
+As a user I want to be able to edit my information.
 https://github.com/ramy-att/trivial-soen341project2023/issues/22
-
-## User Story 4:
-As an Employer, I would like to be able to create, edit, or delete postings. Also to be able to see the applicants to every specific posting. 
-
-# Sprint 3
-## User story 5:
-As an Admin, I would like to be able to delete users (Employer, student) accounts and manage the applications.
-
-
