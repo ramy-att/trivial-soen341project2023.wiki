@@ -25,9 +25,9 @@ As a Employer I would like to be able to create ,edit, or delete postings. Also 
 
 
 ## User Story 3: 4
-As a student I would like to be ablle to browse postings and apply to any of the ones available to me.
+As a student I would like to be able to browse postings and apply to any of the ones available to me.
 https://github.com/ramy-att/trivial-soen341project2023/issues/24
-
+https://github.com/ramy-att/trivial-soen341project2023/issues/43
 
 ## User story 4: 4
 As an Admin, I would like to be able to delete users (Employer, student) accounts.
