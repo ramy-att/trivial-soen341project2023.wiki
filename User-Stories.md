@@ -8,6 +8,7 @@ As a student, I would like to be able to browse postings and apply to any of the
 
 ## User story 3: 
 As a student, I would like to able to manage my accounts information and update it. 
+https://github.com/ramy-att/trivial-soen341project2023/issues/22
 
 ## User Story 4:
 As an Employer, I would like to be able to create, edit, or delete postings. Also to be able to see the applicants to every specific posting. 
