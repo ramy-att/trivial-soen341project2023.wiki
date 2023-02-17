@@ -38,3 +38,4 @@ As an Admin, I would like to be able manage the applications.
 ## User story 6: 2
 As a user I want to be able to edit my information.
 https://github.com/ramy-att/trivial-soen341project2023/issues/22
+https://github.com/ramy-att/trivial-soen341project2023/issues/42
