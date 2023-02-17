@@ -25,7 +25,7 @@
 - Discover API (Post Man)
 - Decide the Structure of the Data Base 
 
-# Sprint 2
+# Sprint 2:
 
 ## Meeting 1: 
 -60 minutes
