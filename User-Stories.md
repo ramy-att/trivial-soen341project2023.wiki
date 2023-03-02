@@ -33,7 +33,18 @@ Task4:
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/5
 
-## User Story 2: 4
+## User story 2: 2
+As a user, I want to be able to edit my information.
+
+Task1:
+
+https://github.com/ramy-att/trivial-soen341project2023/issues/22
+
+Task2:
+
+https://github.com/ramy-att/trivial-soen341project2023/issues/42
+
+## User Story 3: 4
 As a student, I would like to be able to browse postings and apply to any of the ones available to me.
 
 AT: https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#applying-to-postings-as-a-student
@@ -45,17 +56,6 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/24
 Task2:
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/43
-
-## User story 4: 2
-As a user, I want to be able to edit my information.
-
-Task1:
-
-https://github.com/ramy-att/trivial-soen341project2023/issues/22
-
-Task2:
-
-https://github.com/ramy-att/trivial-soen341project2023/issues/42
 
 # Sprint 3
 
