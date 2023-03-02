@@ -14,6 +14,8 @@ User Story N: Story Points;
 
 ## User Story 1: 3
 As a user I want to be able to sign up, sign in.
+AT: https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#sign-up
+AT: https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#sign-in
 
 Task1:
 
@@ -38,6 +40,8 @@ As a Employer I would like to be able to create ,edit, or delete postings. Also 
 
 ## User Story 3: 4
 As a student I would like to be able to browse postings and apply to any of the ones available to me.
+
+https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#applying-to-postings-as-a-student
 
 Task1:
 
