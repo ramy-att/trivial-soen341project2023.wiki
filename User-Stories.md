@@ -35,11 +35,11 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/5
 
 
 ## User Story 2: 4
-As a Employer I would like to be able to create ,edit, or delete postings. Also to be able to see the applicants to every specific posting. 
+As an Employer, I would like to be able to create, edit, or delete postings. Also to be able to see the applicants to every specific posting. 
 
 
 ## User Story 3: 4
-As a student I would like to be able to browse postings and apply to any of the ones available to me.
+As a student, I would like to be able to browse postings and apply to any of the ones available to me.
 
 https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#applying-to-postings-as-a-student
 
@@ -67,6 +67,11 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/42
 ## User story 1: 4
 As an Admin, I would like to be able to delete users (Employer, student) accounts.
 
-## User story 1 (Might be pushed on to next sprint): 3
+## User story 2: 3
 As an Admin, I would like to be able to manage the applications.
 
+## User story 3: 3
+As a student, I should be able to receive new postings from the employer (server-client connection)
+
+## User story 4: 3
+As an employer, I should be able to upload new postings (server-client connection)
