@@ -68,10 +68,7 @@ As an Admin, I would like to be able to manage the applications.
 ## User story 3: 3
 As a student, I should be able to receive new postings from the employer (server-client connection)
 
-## User story 4: 3
-As an employer, I should be able to upload new postings (server-client connection)
-
-## User Story 5: 4
+## User Story 4: 4
 As an Employer, I would like to be able to create, edit, or delete postings. Also to be able to see the applicants to every specific posting. 
 
 Task1: https://github.com/ramy-att/trivial-soen341project2023/issues/63
