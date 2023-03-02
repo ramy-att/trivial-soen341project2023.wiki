@@ -33,10 +33,10 @@ Task4:
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/5
 
-## User Story 3: 4
+## User Story 2: 4
 As a student, I would like to be able to browse postings and apply to any of the ones available to me.
 
-https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#applying-to-postings-as-a-student
+AT: https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#applying-to-postings-as-a-student
 
 Task1:
 
