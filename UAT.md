@@ -4,9 +4,10 @@
 2. Enter required information 
 3. Press submit 
 4. If user exists go to a. Else b
-a. Receive an error message in the form of an alert 
+<p>
+a. Receive an error message in the form of an alert<br/> 
 b. User gets saved to database and an Id is saved locally 
-
+</p>
 # Sign In
 
 1. Navigate to sign in page 
