@@ -16,9 +16,9 @@ b. User gets saved to database and an Id is saved locally
 <p>
 a. user gets logged in by returning id and saving it locally. Redirect user to home page 
 </p>
-<p>
+</br>
 b. user receives an error message in the form of an alert 
-</p>
+
 # Applying to postings as a student:
 
 1. Navigate to postings page 
