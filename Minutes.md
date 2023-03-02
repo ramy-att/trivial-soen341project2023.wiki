@@ -52,9 +52,9 @@
 - Frontend (Mario, Ziad, Khaled) and backend (Tarek, Ramy, Mazen) teams work together on these issues
 
 ## Meeting 5:
--75 minutes
--The bugs discussed in meeting 4 were solved before meeting 5
--Different solutions for uploading files were explored and tested.
--Discussed next steps for sprint 3
+* * -75 minutes
+* * -The bugs discussed in meeting 4 were solved before meeting 5
+* * -Different solutions for uploading files were explored and tested.
+* * -Discussed next steps for sprint 3
 
 
