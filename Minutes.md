@@ -43,4 +43,11 @@
 -Decided about which css and which animations to make.
 
 ## Meeting 3:
+- 45 minutes
 -Finalizing how everyone is doing and if anyone has blockers.
+
+## Meeting 4:
+- 120 minutes
+- Updating and discussing issues and bugs. The main issue discovered is the complexity of uploading a file to the database.
+- Frontend (Mario, Ziad, Khaled) and backend (Tarek, Ramy, Mazen) teams work together on these issues
+
