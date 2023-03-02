@@ -14,10 +14,9 @@ b. User gets saved to database and an Id is saved locally
 3. Press submit 
 4. If user exists go to a. otherwise go to b.
 <p>
-a. user gets logged in by returning id and saving it locally. Redirect user to home page 
+a. user gets logged in by returning id and saving it locally. Redirect user to home page </br> b. user receives an error message in the form of an alert 
 </p>
-</br>
-b. user receives an error message in the form of an alert 
+
 
 # Applying to postings as a student:
 
