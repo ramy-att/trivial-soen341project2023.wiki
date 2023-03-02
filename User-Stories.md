@@ -33,11 +33,6 @@ Task4:
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/5
 
-
-## User Story 2: 4
-As an Employer, I would like to be able to create, edit, or delete postings. Also to be able to see the applicants to every specific posting. 
-
-
 ## User Story 3: 4
 As a student, I would like to be able to browse postings and apply to any of the ones available to me.
 
@@ -75,3 +70,8 @@ As a student, I should be able to receive new postings from the employer (server
 
 ## User story 4: 3
 As an employer, I should be able to upload new postings (server-client connection)
+
+## User Story 5: 4
+As an Employer, I would like to be able to create, edit, or delete postings. Also to be able to see the applicants to every specific posting. 
+
+Task1: https://github.com/ramy-att/trivial-soen341project2023/issues/63
