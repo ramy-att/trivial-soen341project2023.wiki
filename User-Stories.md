@@ -51,14 +51,8 @@ Task2:
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/43
 
-## User story 4: 4
-As an Admin, I would like to be able to delete users (Employer, student) accounts.
-
-## User story 5 (Might be pushed on to next sprint): 3
-As an Admin, I would like to be able manage the applications.
-
-## User story 6: 2
-As a user I want to be able to edit my information.
+## User story 4: 2
+As a user, I want to be able to edit my information.
 
 Task1:
 
@@ -67,3 +61,12 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/22
 Task2:
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/42
+
+# Sprint 3
+
+## User story 1: 4
+As an Admin, I would like to be able to delete users (Employer, student) accounts.
+
+## User story 1 (Might be pushed on to next sprint): 3
+As an Admin, I would like to be able to manage the applications.
+
