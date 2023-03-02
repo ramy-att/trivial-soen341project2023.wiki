@@ -5,8 +5,8 @@
 3. Press submit 
 4. If user exists go to a. Else b
 <p>
-a. Receive an error message in the form of an alert<br/> 
-b. User gets saved to database and an Id is saved locally 
+a. User gets saved to database and can now sign in </br>
+b. Receive an error message in the form of an alert
 </p>
 
 # Sign In
@@ -16,9 +16,15 @@ b. User gets saved to database and an Id is saved locally
 3. Press submit 
 4. If user exists go to a. otherwise go to b.
 <p>
-a. user gets logged in by returning id and saving it locally. Redirect user to home page <br/> b. user receives an error message in the form of an alert 
+a. user gets logged in by returning token and saving it locally. Redirect user to home page <br/> b. user receives an error message in the form of an alert 
 </p>
 
+# Edit profile
+
+1. Navigate to the edit profile page 
+2. Update the required information
+3. Data gets processed in the backend and changes are shown in the db
+4. User stays logged in with new information (new token)
 
 # Applying to postings as a student:
 
