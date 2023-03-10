@@ -69,3 +69,6 @@ Task1: https://github.com/ramy-att/trivial-soen341project2023/issues/63
 
 ## User Story 3: 3
 As an employer, I would like to be able to see every posting and the applicants for every posting. 
+
+## User Story 4: 3
+As a user, I would like to be able to navigate through the pages and know if I mistyped a route.
