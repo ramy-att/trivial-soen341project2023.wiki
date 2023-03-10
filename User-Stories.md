@@ -60,15 +60,12 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/43
 # Sprint 3
 
 ## User story 1: 4
-As an Admin, I would like to be able to delete users (Employer, student) accounts.
-
-## User story 2: 3
-As an Admin, I would like to be able to manage the applications.
-
-## User story 3: 3
 As a student, I should be able to receive new postings from the employer (server-client connection)
 
-## User Story 4: 4
-As an Employer, I would like to be able to create, edit, or delete postings. Also to be able to see the applicants to every specific posting. 
+## User Story 2: 4
+As an Employer, I would like to be able to create, edit, and delete postings. 
 
 Task1: https://github.com/ramy-att/trivial-soen341project2023/issues/63
+
+## User Story 3: 3
+As an employer, I would like to be able to see every posting and the applicants for every posting. 
