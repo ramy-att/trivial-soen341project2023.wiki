@@ -62,13 +62,26 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/43
 ## User story 1: 4
 As a student, I should be able to receive new postings from the employer (server-client connection)
 
+Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/43
+
 ## User Story 2: 4
 As an Employer, I would like to be able to create, edit, and delete postings. 
 
-Task1: https://github.com/ramy-att/trivial-soen341project2023/issues/63
+Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/87
 
 ## User Story 3: 3
 As an employer, I would like to be able to see every posting and the applicants for every posting. 
 
+Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/63
+
 ## User Story 4: 3
 As a user, I would like to be able to navigate through the pages and know if I mistyped a route.
+
+Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/89
+
+Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/69
+
+## User Story 5: 3 (Pusehd from Sprint 2)
+As a student, I would like my resume and CV to be saved with my profile.
+
+Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/55
