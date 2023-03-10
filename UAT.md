@@ -34,3 +34,28 @@ a. user gets logged in by returning token and saving it locally. Redirect user t
 4. Press apply in the top right 
 5. Can submit resume, transcript, cover letter 
 6. When at least the resume is submitted save the application and return a success message (error if doesn’t work)
+
+# View posting as Employer:
+
+1. Navigate to postings page 
+2. Select the posting that needs to be viewed
+3. See all the postings information and applicants
+4. Be able to download the necessary information, reject/accept applicants 
+
+# Create Posting:
+
+1. Navigate to postings page 
+2. Select option of adding a new posting
+3. Enter all the necessary information
+4. Receive a confirmation that the posting was saved
+5. Automatically see all the postings updated.
+
+# Editing Posting:
+
+1. Navigate to postings page 
+2. Select the posting that needs editing
+3. Select the option to edit
+4. See all the current information
+5. Update only what needs editing 
+6. Get a confirmation that the changes were saved
+7. View the new information
