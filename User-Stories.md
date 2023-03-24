@@ -86,3 +86,4 @@ Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/69
 As a student, I would like my resume and CV to be saved with my profile.
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/55
+Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/114
