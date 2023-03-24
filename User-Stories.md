@@ -66,7 +66,7 @@ Risk: The employer does not have any postings yet.
 
 Probability: low, employer would usually have at least one posting.
 
-Impact: The posting page shows empty page without any pages.
+Impact: The posting page shows empty page with error.
 
 counter-measurements: the pages does not show error, it shows only an empty page instead.
 
@@ -74,6 +74,14 @@ Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/43
 
 ## User Story 2: 5
 As an Employer, I would like to be able to create, edit, and delete postings. 
+
+Risk: create posting that already exist.
+
+Probability: low, employer would usually create only one posting for position.
+
+Impact: having many duplicated postings .
+
+counter-measurements: allow the employer to delete/edit and create posting created by them.
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/23
 
@@ -113,13 +121,13 @@ Task 4: https://github.com/ramy-att/trivial-soen341project2023/issues/110
 ## User Story 4: 3
 As a user, I would like to be able to navigate through the pages and know if I mistyped a route.
 
-Risk: The employer does not have any postings yet.
+Risk: The user mistypes a url route.
 
-Probability: low, employer would usually have at least one posting
+Probability: high, user can always mistype routes to reach a specific page the want to reach
 
-Impact: The posting page shows empty page without any pages.
+Impact: the user would not reach the page that they are looking for.
 
-counter-measurements: the pages does not show error, it shows only an empty page instead.
+counter-measurements: an error page is shown that allows the user to sign-in again and the nav-bar is shown with the links that the user might need.
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/89
 
@@ -128,12 +136,28 @@ Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/69
 ## User Story 5: 3 (Pushed from Sprint 2)
 As a student, I would like my resume and CV to be saved with my profile.
 
+Risk: he might try to apply a file that is not a pdf.
+
+Probability: low, user can try to upload the files with the format they are most comfortable with.
+
+Impact: the file is not going to be saved in the database.
+
+counter-measurements: an error message is returned telling the user he has to change the file to pdf format.
+
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/55
 
 Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/114
 
 ## User story 6: 4
 As a student, I would like to apply to postings I like and view all my applications.
+
+Risk: them user sees other applicants applications that he did not applied to.
+
+Probability: low, user would get other users' applications to view.
+
+Impact: the user would confused since they did not apply to these posting.
+
+counter-measurements: allow the user to show only posting related to them and their ID.
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/23
 
