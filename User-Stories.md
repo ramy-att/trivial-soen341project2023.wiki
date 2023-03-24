@@ -74,6 +74,7 @@ Task 4: https://github.com/ramy-att/trivial-soen341project2023/issues/106
 Task 5: https://github.com/ramy-att/trivial-soen341project2023/issues/107
 Task 6: https://github.com/ramy-att/trivial-soen341project2023/issues/109
 Task 7: https://github.com/ramy-att/trivial-soen341project2023/issues/111
+Task 8:https://github.com/ramy-att/trivial-soen341project2023/issues/113
 
 ## User Story 3: 3
 As an employer, I would like to be able to see every posting and the applicants for every posting. 
