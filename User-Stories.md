@@ -68,20 +68,30 @@ Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/43
 As an Employer, I would like to be able to create, edit, and delete postings. 
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/23
+
 Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/87
+
 Task 3: https://github.com/ramy-att/trivial-soen341project2023/issues/104
+
 Task 4: https://github.com/ramy-att/trivial-soen341project2023/issues/106
+
 Task 5: https://github.com/ramy-att/trivial-soen341project2023/issues/107
+
 Task 6: https://github.com/ramy-att/trivial-soen341project2023/issues/109
+
 Task 7: https://github.com/ramy-att/trivial-soen341project2023/issues/111
+
 Task 8:https://github.com/ramy-att/trivial-soen341project2023/issues/113
 
 ## User Story 3: 3
 As an employer, I would like to be able to see every posting and the applicants for every posting. 
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/63
+
 Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/95
+
 Task 3: https://github.com/ramy-att/trivial-soen341project2023/issues/116
+
 Task 4: https://github.com/ramy-att/trivial-soen341project2023/issues/110
 
 ## User Story 4: 3
@@ -95,12 +105,16 @@ Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/69
 As a student, I would like my resume and CV to be saved with my profile.
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/55
+
 Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/114
 
 ## User story 6: 4
 As a student, I would like to apply to postings I like and view all my applications.
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/23
+
 Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/103
+
 Task 3: https://github.com/ramy-att/trivial-soen341project2023/issues/119
+
 Task 4: https://github.com/ramy-att/trivial-soen341project2023/issues/108
