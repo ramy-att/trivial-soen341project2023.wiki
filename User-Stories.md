@@ -57,10 +57,18 @@ Task2:
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/43
 
-# Sprint 3
+# Sprint 3 && user stories (risks and countermeasures)
 
 ## User story 1: 4
-As a student, I should be able to receive new postings from the employer (server-client connection)
+As a student, I should be able to see new postings from the employer (server-client connection)
+
+Risk: The employer does not have any postings yet.
+
+Probability: low, employer would usually have at least one posting.
+
+Impact: The posting page shows empty page without any pages.
+
+counter-measurements: the pages does not show error, it shows only an empty page instead.
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/43
 
@@ -86,6 +94,14 @@ Task 8:https://github.com/ramy-att/trivial-soen341project2023/issues/113
 ## User Story 3: 3
 As an employer, I would like to be able to see every posting and the applicants for every posting. 
 
+Risk: the student may apply many times.
+
+Probability: high, the student would send a lot of applications at once.
+
+Impact: burdening the Database, employer will see the same exact student many times.
+
+counter-measurements: checks if the student applied to a specific posting, disallow the applicant from applying again by removing the button from this specific posting .
+
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/63
 
 Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/95
@@ -96,6 +112,14 @@ Task 4: https://github.com/ramy-att/trivial-soen341project2023/issues/110
 
 ## User Story 4: 3
 As a user, I would like to be able to navigate through the pages and know if I mistyped a route.
+
+Risk: The employer does not have any postings yet.
+
+Probability: low, employer would usually have at least one posting
+
+Impact: The posting page shows empty page without any pages.
+
+counter-measurements: the pages does not show error, it shows only an empty page instead.
 
 Task 1: https://github.com/ramy-att/trivial-soen341project2023/issues/89
 
