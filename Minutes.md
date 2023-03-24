@@ -57,4 +57,35 @@
 * Different solutions for uploading files were explored and tested.
 * Discussed next steps for sprint 3
 
+# Sprint 3:
+
+## Meeting 1: 
+- 120 minutes
+- Decided who is doing what for this sprint: 
+    - Mario, Khaled, Ramy: Connection of applications and postings from back to front
+    - Mazen: Uploading files
+    - Ramy:  Easier calls (e.g. getStudentApplications)
+    - Tarek: Update employer controllers, and the respective frontend calls, documentation for backend
+- Discussed new issues:
+    - Should create easier calls to create postings, and applications.
+    - Should create an applications page for students to display their applications.
+    - Should fetch all data from the db, post new postings, and applications to db, allow editing, and delete postings.
+    - Should let the employer be able to change the status of applications.
+    - Students should be able to change files
+
+## Meeting 2: 
+- 60 minutes
+- Discuss the main issue: backend cannot receive new files (Resume, Cover letter, Transcript)
+- This raised the issue of how to upload in the frontend as well
+
+## Meeting 3:
+- 60 minutes
+- Discuss minor issues: nav link issues, redirection issues, clearing forms, and closing modals.
+
+## Meeting 4:
+- 75 minutes
+- Ensured job postings --> applications from student and employer perspectives workflow is working
+- Finalized back-front connections
+
+
 
