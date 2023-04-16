@@ -178,3 +178,4 @@ Risk: the user does not understand that the posting got deleted
 Probability: low, user would see the posting also got removed
 
 Impact: the user would be confused since they applied to a posting and it got deleted
+
