@@ -151,7 +151,7 @@ Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/114
 ## User story 6: 4
 As a student, I would like to apply to postings I like and view all my applications.
 
-Risk: them user sees other applicants applications that he did not applied to.
+Risk: the user sees other applicants applications that he did not apply to.
 
 Probability: low, user would get other users' applications to view.
 
@@ -166,3 +166,15 @@ Task 2: https://github.com/ramy-att/trivial-soen341project2023/issues/103
 Task 3: https://github.com/ramy-att/trivial-soen341project2023/issues/119
 
 Task 4: https://github.com/ramy-att/trivial-soen341project2023/issues/108
+
+# Sprint 4
+
+## User Story 1: 3
+
+As a student, I would like my application to be deleted if the employer deletes a posting and is no longer considering it
+
+Risk: the user does not understand that the posting got deleted
+
+Probability: low, user would see the posting also got removed
+
+Impact: the user would be confused since they applied to a posting and it got deleted
