@@ -87,5 +87,27 @@
 - Ensured job postings --> applications from student and employer perspectives workflow is working
 - Finalized back-front connections
 
+# Sprint 4:
+
+## Meeting 1 :
+- 60 minutes
+- Decided on the test framework (JEST).
+- Decided our risk tolerance for the tests.
+- Divided who will work on what. 
+
+## Meeting 2 :
+- 90 minutes
+- Prepared for our presentation, and decided on what to include in it.
+- Divided who would present which part of the presentation.
+
+## Meeting 3 :
+- 60 minutes
+- Debugged testing issues.
+- Refactored the code.
+
+## Meeting 4 :
+- 60 minutes
+- Practiced the presentation.
+- Suggested small changes on each other's parts.
 
 
