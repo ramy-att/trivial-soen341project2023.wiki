@@ -182,13 +182,19 @@ Impact: the user would be confused since they applied to a posting and it got de
 ### Task 1: 
 Create testing cases for the backend.
 Sub-Task 1: Create test cases for student features 
+https://github.com/ramy-att/trivial-soen341project2023/issues/145
 Sub-Task 2: Create test cases for employer features 
+https://github.com/ramy-att/trivial-soen341project2023/issues/146
 Sub-Task 3: Create test cases for postings features 
+https://github.com/ramy-att/trivial-soen341project2023/issues/147
 Sub-Task 4: Create test cases for application features 
+https://github.com/ramy-att/trivial-soen341project2023/issues/148
 
 ### Task 2: 
 Create testing cases for the front end.
 Sub-Task 1: Create test cases for the data table component as it's the main component in the front-end. 
+https://github.com/ramy-att/trivial-soen341project2023/issues/144
 
 ### Taske 3: 
 Refactor the code and remove unnecessary comments in the code. Clean code to the more general reactJS syntax.
+https://github.com/ramy-att/trivial-soen341project2023/issues/153
