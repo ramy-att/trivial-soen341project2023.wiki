@@ -169,7 +169,7 @@ Task 4: https://github.com/ramy-att/trivial-soen341project2023/issues/108
 
 # Sprint 4
 
-## User Story 1: 3
+## User Story 2: 3
 
 As a student, I would like my application to be deleted if the employer deletes a posting and is no longer considering it
 
@@ -178,6 +178,16 @@ Risk: the user does not understand that the posting got deleted
 Probability: low, user would see the posting also got removed
 
 Impact: the user would be confused since they applied to a posting and it got deleted
+
+## User Story 3: 3
+
+As a student, I would to receive email notifications of updates to my application status.
+
+Risk: the user does not check email often and misses updates
+
+Probability: low, user needs to check email when they apply to jobs
+
+Impact: the user would miss important details regarding the position
 
 ### Task 1: 
 Create testing cases for the backend.
