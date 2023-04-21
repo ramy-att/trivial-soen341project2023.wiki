@@ -9,6 +9,14 @@
 ## Each user story must have assigned story points.
 
 User Story N: Story Points;
+#Sprint 1
+### Task 1: Choose the Tech Stack we are going to use (MERN).
+### Task 2: Divide the work and who will work front-end or backend.
+### Task 3: Setup the environment for the project 
+Sub-Task 1: Install React Packages and set up the front en
+Sub-Task 2: Install Node JS and its packages.
+Sub-Task 3: Create a MongoDB account.
+Sub-Task 4: Designing the front end on Canvas. 
 
 # Sprint 2
 
