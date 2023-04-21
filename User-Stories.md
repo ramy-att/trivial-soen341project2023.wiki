@@ -9,6 +9,7 @@
 ## Each user story must have assigned story points.
 
 User Story N: Story Points;
+
 #Sprint 1
 ### Task 1: Choose the Tech Stack we are going to use (MERN).
 ### Task 2: Divide the work and who will work front-end or backend.
