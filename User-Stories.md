@@ -17,11 +17,11 @@ As a user I want to be able to sign up, sign in.
 AT: https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#sign-up
 AT: https://github.com/ramy-att/trivial-soen341project2023/wiki/UAT#sign-in
 
-Task1: Khaled
+Task1: Khaled/Mario
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/39
 
-Task2: Tarek
+Task2: Tarek/Mazen
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/32
 
@@ -29,18 +29,18 @@ Task3: Khaled
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/38
 
-Task4: Khaled
+Task4: Khaled/mario
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/5
 
 ## User story 2: 2
 As a user, I want to be able to edit my information.
 
-Task1: Ramy
+Task1: Ziad
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/22
 
-Task2: Ramy
+Task2: Ziad
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/42
 
@@ -84,16 +84,16 @@ Impact: having many duplicated postings .
 
 counter-measurements: allow the employer to delete/edit and create posting created by them.
 
-Task 1: Ramy
+Task 1: Tarek
 https://github.com/ramy-att/trivial-soen341project2023/issues/23
 
 Task 2: Ramy
 https://github.com/ramy-att/trivial-soen341project2023/issues/87
 
-Task 3: Tarek
+Task 3: Mazen
 https://github.com/ramy-att/trivial-soen341project2023/issues/104
 
-Task 4: Ramy
+Task 4: Mario
 https://github.com/ramy-att/trivial-soen341project2023/issues/106
 
 Task 5: Khaled
@@ -128,7 +128,7 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/95
 Task 3: Ramy
 https://github.com/ramy-att/trivial-soen341project2023/issues/116
 
-Task 4: Khaled
+Task 4: Mario
 https://github.com/ramy-att/trivial-soen341project2023/issues/110
 
 ## User Story 4: 3
@@ -145,7 +145,7 @@ counter-measurements: an error page is shown that allows the user to sign-in aga
 Task 1: Ramy
 https://github.com/ramy-att/trivial-soen341project2023/issues/89
 
-Task 2: Ramy
+Task 2: Mario
 https://github.com/ramy-att/trivial-soen341project2023/issues/69
 
 ## User Story 5: 3 (Pushed from Sprint 2)
@@ -159,7 +159,7 @@ Impact: the file is not going to be saved in the database.
 
 counter-measurements: an error message is returned telling the user he has to change the file to pdf format.
 
-Task 1: Tarek
+Task 1: Tarek/Mazen
 https://github.com/ramy-att/trivial-soen341project2023/issues/55
 
 Task 2: Ramy
@@ -176,16 +176,16 @@ Impact: the user would confused since they did not apply to these posting.
 
 counter-measurements: allow the user to show only posting related to them and their ID.
 
-Task 1: Ramy
+Task 1: Tarek
 https://github.com/ramy-att/trivial-soen341project2023/issues/23
 
-Task 2: Tarek
+Task 2: Mazen
 https://github.com/ramy-att/trivial-soen341project2023/issues/103
 
 Task 3: Mario
 https://github.com/ramy-att/trivial-soen341project2023/issues/119
 
-Task 4: Khaled
+Task 4: Khaled/Mario
 https://github.com/ramy-att/trivial-soen341project2023/issues/108
 
 # Sprint 4
@@ -210,25 +210,28 @@ Probability: low, user needs to check email when they apply to jobs
 
 Impact: the user would miss important details regarding the position
 
-### Task 1: Ramy
+### Task 1: Tarek
 Create testing cases for the backend.
 Sub-Task 1: Create test cases for student features 
 https://github.com/ramy-att/trivial-soen341project2023/issues/145
 
-Sub-Task 2: Create test cases for employer features 
+Sub-Task 2: Ramy
+Create test cases for employer features 
 https://github.com/ramy-att/trivial-soen341project2023/issues/146
 
-Sub-Task 3: Create test cases for postings features 
+Sub-Task 3: Mazen
+Create test cases for postings features 
 https://github.com/ramy-att/trivial-soen341project2023/issues/147
 
-Sub-Task 4: Create test cases for application features 
+Sub-Task 4: Ramy
+Create test cases for application features 
 https://github.com/ramy-att/trivial-soen341project2023/issues/148
 
-### Task 2: Ramy
+### Task 2: Khaled
 Create testing cases for the front end.
 Sub-Task 1: Create test cases for the data table component as it's the main component in the front-end. 
 https://github.com/ramy-att/trivial-soen341project2023/issues/144
 
-### Taske 3: Ramy
+### Taske 3: Everyone
 Refactor the code and remove unnecessary comments in the code. Clean code to the more general reactJS syntax.
 https://github.com/ramy-att/trivial-soen341project2023/issues/153
