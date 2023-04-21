@@ -190,6 +190,18 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/108
 
 # Sprint 4
 
+## User Story 1: 3
+
+As a user, I would like to be able to filter for specific results in my tables.
+
+Risk: the user could mislook for something by using incorrect keywords
+
+Probability: low, all columns yield results and filtering is applied automatically on any change of text
+
+Impact: the user would think the result they want does not exist
+
+https://github.com/ramy-att/trivial-soen341project2023/issues/59
+
 ## User Story 2: 3
 
 As a student, I would like my application to be deleted if the employer deletes a posting and is no longer considering it
