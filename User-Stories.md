@@ -53,7 +53,7 @@ Task1: Ramy
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/24
 
-Task2: Ramy
+Task2: Khaled
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/43
 
