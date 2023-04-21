@@ -40,7 +40,7 @@ Task1: Ziad
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/22
 
-Task2: Ziad
+Task2: Ziad/Khaled
 
 https://github.com/ramy-att/trivial-soen341project2023/issues/42
 
