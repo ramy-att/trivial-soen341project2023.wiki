@@ -125,7 +125,7 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/63
 Task 2: Ramy
 https://github.com/ramy-att/trivial-soen341project2023/issues/95
 
-Task 3: Ramy
+Task 3: Khaled
 https://github.com/ramy-att/trivial-soen341project2023/issues/116
 
 Task 4: Mario
