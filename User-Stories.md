@@ -232,6 +232,6 @@ Create testing cases for the front end.
 Sub-Task 1: Create test cases for the data table component as it's the main component in the front-end. 
 https://github.com/ramy-att/trivial-soen341project2023/issues/144
 
-### Taske 3: Everyone
+### Task 3: Everyone
 Refactor the code and remove unnecessary comments in the code. Clean code to the more general reactJS syntax.
 https://github.com/ramy-att/trivial-soen341project2023/issues/153
