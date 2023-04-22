@@ -224,6 +224,8 @@ Probability: low, user would see the posting also got removed
 
 Impact: the user would be confused since they applied to a posting and it got deleted
 
+https://github.com/ramy-att/trivial-soen341project2023/issues/142
+
 ## User Story 3: 3
 
 As a student, I would to receive email notifications of updates to my application status.
@@ -233,6 +235,8 @@ Risk: the user does not check email often and misses updates
 Probability: low, user needs to check email when they apply to jobs
 
 Impact: the user would miss important details regarding the position
+
+https://github.com/ramy-att/trivial-soen341project2023/issues/60
 
 ### Task 1: Backend
 Create testing cases for the backend.
