@@ -236,6 +236,7 @@ Impact: the user would miss important details regarding the position
 
 ### Task 1: Backend
 Create testing cases for the backend.
+
 Sub-Task 1: Tarek
 Create test cases for student features 
 https://github.com/ramy-att/trivial-soen341project2023/issues/145
@@ -254,6 +255,7 @@ https://github.com/ramy-att/trivial-soen341project2023/issues/148
 
 ### Task 2: Frontend 
 Create testing cases for the front end.
+
 Sub-Task 1: Khaled
 Create test cases for the data table component as it's the main component in the front-end. 
 https://github.com/ramy-att/trivial-soen341project2023/issues/144
