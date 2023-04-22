@@ -234,9 +234,10 @@ Probability: low, user needs to check email when they apply to jobs
 
 Impact: the user would miss important details regarding the position
 
-### Task 1: Tarek
+### Task 1: Backend
 Create testing cases for the backend.
-Sub-Task 1: Create test cases for student features 
+Sub-Task 1: Tarek
+Create test cases for student features 
 https://github.com/ramy-att/trivial-soen341project2023/issues/145
 
 Sub-Task 2: Ramy
@@ -251,9 +252,10 @@ Sub-Task 4: Ramy
 Create test cases for application features 
 https://github.com/ramy-att/trivial-soen341project2023/issues/148
 
-### Task 2: Khaled
+### Task 2: Frontend 
 Create testing cases for the front end.
-Sub-Task 1: Create test cases for the data table component as it's the main component in the front-end. 
+Sub-Task 1: Khaled
+Create test cases for the data table component as it's the main component in the front-end. 
 https://github.com/ramy-att/trivial-soen341project2023/issues/144
 
 ### Task 3: Everyone
